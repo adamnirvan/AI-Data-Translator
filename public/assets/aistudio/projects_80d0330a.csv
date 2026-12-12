@@ -1,0 +1,11 @@
+id,name,description,startDate,endDate,contractValue,initialCapital,retentionRate,warrantyDuration,supervisorId,createdAt,updatedAt
+P001,Perawatan & Retensi Taman Cluster Melati Asri,Data dummy MRI | kode MLTI-RT | PJ Asmuni,2026-06-01,2026-11-24,90000000,60000000,10,3,U002,2026-05-22T09:00:00Z,2026-05-22T09:00:00Z
+P002,Perawatan & Retensi Lanskap Hotel Anggrek,Data dummy APH | kode ANGK-RT | PJ Cengkir,2026-06-02,2026-11-17,95000000,65000000,10,3,U003,2026-05-23T09:00:00Z,2026-05-23T09:00:00Z
+P003,Penghijauan Taman Cluster Harmoni Timur,Data dummy GHN | kode HARM-T1 | PJ Estiawan,2026-06-02,2026-08-22,185000000,125000000,10,3,U004,2026-05-23T09:00:00Z,2026-05-23T09:00:00Z
+P004,Pekerjaan Vertical Garden Hotel Merpati,Data dummy MHS | kode MRPT-VG | PJ Damu,2026-06-15,2026-09-12,215000000,145000000,10,3,U005,2026-06-05T09:00:00Z,2026-06-05T09:00:00Z
+P005,Pekerjaan Taman Koridor Ruko Boulevard C7,Data dummy SBN | kode BLVD-C7 | PJ Hafshah,2026-06-20,2026-09-26,200000000,135000000,10,3,U006,2026-06-10T09:00:00Z,2026-06-10T09:00:00Z
+P006,Penataan Lanskap Resort Lembah Pinus,Data dummy LPP | kode LMBH-PN | PJ Cayadi,2026-07-01,2026-10-31,265000000,180000000,10,3,U007,2026-06-21T09:00:00Z,2026-06-21T09:00:00Z
+P007,Pekerjaan Taman Rumput & Pohon Kawasan Greenhill,Data dummy GPM | kode GRNH-U2 | PJ Vicky,2026-07-11,2026-10-24,145000000,100000000,10,3,U008,2026-07-01T09:00:00Z,2026-07-01T09:00:00Z
+P008,Penghijauan Boulevard Cluster Cendana Barat,Data dummy CKR | kode CNDN-B3 | PJ Surya,2026-07-15,2026-10-17,185000000,125000000,10,3,U009,2026-07-05T09:00:00Z,2026-07-05T09:00:00Z
+P009,Pekerjaan Penghijauan Kawasan Bisnis Teras Selatan,Data dummy TSK | kode TRAS-SL | PJ Mala,2026-08-05,2026-11-21,175000000,120000000,10,3,U010,2026-07-26T09:00:00Z,2026-07-26T09:00:00Z
+P010,Taman Atap & Pohon Soga Menara Soka,Data dummy SKU | kode SOKA-M9 | PJ Atma,2026-08-15,2026-11-25,280000000,190000000,10,3,U011,2026-08-05T09:00:00Z,2026-08-05T09:00:00Z

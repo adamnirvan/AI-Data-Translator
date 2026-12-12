@@ -1,0 +1,6 @@
+{
+  "name": "AI Data Translator",
+  "description": "Penerjemah dataset terstruktur (CSV & XLSX) menjadi narasi Bahasa Indonesia yang deskriptif, analitis, dan dilengkapi statistik serta diagram pendukung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
